@@ -1,0 +1,36 @@
+-- demo.luapp — demonstração do pré-processador LuaPlus
+
+-- Operadores aritméticos
+local x = 100
+x += 25       -- 125
+x -= 5        -- 120
+x *= 2        -- 240
+x /= 4        -- 60
+x //= 7       -- 8  (divisão inteira)
+x %= 5        -- 3
+x ^= 3        -- 27
+x **= 2       -- 729  (**= como alias de ^=)
+
+-- Concatenação
+local nome = "Lua"
+nome ..= "Plus"
+nome ..= " v1.0"
+
+-- Acesso a campo
+local config = { volume = 50, lives = 3 }
+config.volume += 10   -- 60
+config.lives -= 1     -- 2
+
+-- Strings literais NÃO devem ser alteradas
+local dica = "use x += 1 para incrementar"
+local outra = 'ou s ..= "texto" para concatenar'
+
+-- Comentários NÃO devem ser alterados
+-- x += 999 isso é só um comentário
+
+print("x      =", x)
+print("nome   =", nome)
+print("volume =", config.volume)
+print("lives  =", config.lives)
+print("dica   =", dica)
+print("outra  =", outra)
