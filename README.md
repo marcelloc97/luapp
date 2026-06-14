@@ -90,3 +90,16 @@ Saída esperada:
 ```text
 PASS: all operator transformations are correct.
 ```
+
+## Fluxo rápido de contribuição
+```bash
+# criar branch de trabalho
+git switch -c feat/minha-mudanca
+
+# validar antes de enviar
+./test_transformations.sh
+luapp run demo.luapp
+
+# publicar branch
+git push -u origin feat/minha-mudanca
+```
